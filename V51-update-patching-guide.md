@@ -1,4 +1,4 @@
-# IMPORTANT: Every time after installing mods you have to install an experimental custom-types build that you can get from [here](https://github.com/ComputerElite/QuestAppVersionSwitcher/releases/download/1.10.8/CustomTypesPatched.qmod)
+**IMPORTANT: Every time after installing mods you have to install an experimental custom-types build that you can get from [here](https://github.com/ComputerElite/QuestAppVersionSwitcher/releases/download/1.10.8/CustomTypesPatched.qmod)**
 
 ## Help I can't install beat saber!
 
@@ -16,9 +16,9 @@ adb uninstall com.beatgames.beatsaber
 
 ## Patching
 
-1. Open the QuestAppVersionSwitcher and select the game you want to patch (Beat Saber)
+1. Open the QuestAppVersionSwitcher and press "Change app"
 ![image](https://user-images.githubusercontent.com/8300099/229697326-c889e37f-50eb-4305-9e6a-cc69b447b59e.png)
-2. Select the game you want to patch (Beat Saber if you forgot lmao)
+2. Select the game you want to patch (com.beatgames.beatsaber), list is scrollable
 ![image](https://user-images.githubusercontent.com/8300099/229697579-dc935ee7-832f-46a5-9052-e034ce2e1b1f.png)
 3. Click on "Mod my game" on the sidebar to open the modding page, and press "Patch it now".
 ![image](https://user-images.githubusercontent.com/8300099/229698145-ccca1ac4-7018-42c9-aba7-5b6f67287677.png)
@@ -35,6 +35,24 @@ Second button opens "All files access" permission settings for the game, allow i
 <img width="723" alt="image" src="https://user-images.githubusercontent.com/8300099/229700054-3b4f0a7c-f4be-4b1c-a4ef-4a2dfc6d3b6a.png">
 
 7. Your Beat Saber is succesfully patched!
+
+## How to get mods
+
+### The built in website way
+
+
+
+You can get mods by pressing "Get mods and cosmetics" and clicking on "Open Beat Saber Mods Page", it will open up a website with mods you can install just by clicking download, don't forget to select your game at the top.
+
+**Install core mods first**: We have a bug where it won't install all core mods if you click on button "download all core mods", just click on "Download"
+for every mod in "Core mods section", these mods are essential!
+
+<img width="726" alt="image" src="https://user-images.githubusercontent.com/8300099/229703282-fb3f218c-8fcc-4d50-80b7-e106cb63e155.png">
+
+Once you finished picking mods, press "QuestAppVersionSwitcher" button at the top right, it will return you to the main menu of QuestAppVersionSwitcher
+Then go to installed mods and manage mods there.
+
+
 
 
 
