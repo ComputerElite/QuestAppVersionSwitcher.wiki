@@ -52,8 +52,11 @@ for every mod in "Core mods section", these mods are essential!
 Once you finished picking mods, press "QuestAppVersionSwitcher" button at the top right, it will return you to the main menu of QuestAppVersionSwitcher
 Then go to installed mods and manage mods there.
 
+### How to get custom types experimental fix on android?
 
+Open "Get mods and cosmetics" section and click on "Open Beat Saber Mods Page" and click on V51 experimental, it should start to install
 
+<img width="639" alt="image" src="https://user-images.githubusercontent.com/8300099/229727966-9f6c153e-7aa9-4248-a283-2f10f57fcaed.png">
 
 
 
