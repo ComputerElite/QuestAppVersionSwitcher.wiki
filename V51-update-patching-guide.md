@@ -1,0 +1,42 @@
+# IMPORTANT: Every time after installing mods you have to install an experimental custom-types build that you can get from [here](https://github.com/ComputerElite/QuestAppVersionSwitcher/releases/download/1.10.8/CustomTypesPatched.qmod)
+
+## Help I can't install beat saber!
+
+If you can't install beatsaber and it disappeared from your library after the update, you need to use adb to uninstall the game and reinstall it from the oculus store. Google how to use adb if you don't know how to use it. Here's the command to uninstall the game:
+
+```
+adb uninstall com.beatgames.beatsaber
+```
+
+## Prerequisites
+
+* [latest QuestAppVersionSwitcher](https://github.com/ComputerElite/QuestAppVersionSwitcher/releases/latest) installed
+* official beat saber installed (1.28 was tested for the guide)
+* experimental [custom types](https://github.com/ComputerElite/QuestAppVersionSwitcher/releases/download/1.10.8/CustomTypesPatched.qmod) mod build
+
+## Patching
+
+1. Open the QuestAppVersionSwitcher and select the game you want to patch (Beat Saber)
+![image](https://user-images.githubusercontent.com/8300099/229697326-c889e37f-50eb-4305-9e6a-cc69b447b59e.png)
+2. Select the game you want to patch (Beat Saber if you forgot lmao)
+![image](https://user-images.githubusercontent.com/8300099/229697579-dc935ee7-832f-46a5-9052-e034ce2e1b1f.png)
+3. Click on "Mod my game" on the sidebar to open the modding page, and press "Patch it now".
+![image](https://user-images.githubusercontent.com/8300099/229698145-ccca1ac4-7018-42c9-aba7-5b6f67287677.png)
+4. Wait for the game to get patched (if it hangs for more than 5 minutes, rerun the app, it breaks sometimes)
+![image](https://user-images.githubusercontent.com/8300099/229698325-790ebba8-f279-4d0e-9c59-e1be2a824b04.png)
+5. Follow the steps in the popup to install patched beatsaber
+![image](https://user-images.githubusercontent.com/8300099/229699206-50477290-51b5-4b1e-91e5-177d844bccdf.png)
+![image](https://user-images.githubusercontent.com/8300099/229699230-6e9bd7d1-f6e0-4e70-9cf2-42c516bb0af9.png)
+![image](https://user-images.githubusercontent.com/8300099/229699275-8643b4c2-0088-46ac-b348-379b87679ee4.png)
+![image](https://user-images.githubusercontent.com/8300099/229699323-2c925fb6-3863-4d17-98ee-6339d6213722.png)
+6. Make sure Beat Saber has permissions to access all files by going to "Tools and options" and click these two buttons, allow everything and go back to the app. 
+Second button opens "All files access" permission settings for the game, allow it and press back. If it's greyed out it means that you haven't installed patched beat saber, start over lmao.
+<img width="538" alt="image" src="https://user-images.githubusercontent.com/8300099/229699632-ba0c5613-0c28-4423-9e97-4201a541876c.png">
+<img width="723" alt="image" src="https://user-images.githubusercontent.com/8300099/229700054-3b4f0a7c-f4be-4b1c-a4ef-4a2dfc6d3b6a.png">
+
+7. Your Beat Saber is succesfully patched!
+
+
+
+
+
