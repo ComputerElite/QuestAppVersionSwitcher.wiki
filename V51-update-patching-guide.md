@@ -56,8 +56,7 @@ Second button opens "All files access" permission settings for the game, allow i
 
 You can get mods by pressing "Get mods and cosmetics" and clicking on "Open Beat Saber Mods Page", it will open up a website with mods you can install just by clicking download, don't forget to select your game at the top.
 
-**Install core mods first**: We have a bug where it won't install all core mods if you click on button "download all core mods", just click on "Download"
-for every mod in "Core mods section", these mods are essential!
+**Install core mods first**: Click on button "download all core mods", these mods are essential!
 
 <img width="726" alt="image" src="https://user-images.githubusercontent.com/8300099/229703282-fb3f218c-8fcc-4d50-80b7-e106cb63e155.png">
 
