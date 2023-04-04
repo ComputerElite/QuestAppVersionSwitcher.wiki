@@ -52,7 +52,16 @@ for every mod in "Core mods section", these mods are essential!
 Once you finished picking mods, press "QuestAppVersionSwitcher" button at the top right, it will return you to the main menu of QuestAppVersionSwitcher
 Then go to installed mods and manage mods there.
 
-### How to get custom types experimental fix on quest?
+### By using a pc
+
+Mods page can be accessed if your quest is on the same network as your pc
+To get your IP open the "Tools & Options" section and scroll to the bottom, you'll see adresses where your quest is available
+
+<img width="570" alt="image" src="https://user-images.githubusercontent.com/8300099/229730271-0771b4e9-2614-4848-b14e-04a5a3ffda37.png">
+ 
+Or you can download [Quest Patcher](https://github.com/Lauriethefish/QuestPatcher) on your pc and manage the mods through adb connection instead
+
+## How to get custom types experimental fix on quest?
 
 Open "Get mods and cosmetics" section and click on "Open Beat Saber Mods Page" and click on V51 experimental, it should start to install 
 
