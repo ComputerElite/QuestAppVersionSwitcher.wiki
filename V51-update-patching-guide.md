@@ -39,14 +39,7 @@ adb uninstall com.beatgames.beatsaber
 ![image](https://user-images.githubusercontent.com/8300099/229699275-8643b4c2-0088-46ac-b348-379b87679ee4.png)
 ![image](https://user-images.githubusercontent.com/8300099/229699323-2c925fb6-3863-4d17-98ee-6339d6213722.png)
 
-6. Make sure Beat Saber has permissions to access all files by going to "Tools and options" and click these two buttons, allow everything and go back to the app. 
-
-Second button opens "All files access" permission settings for the game, allow it and press back. If it's greyed out it means that you haven't installed patched beat saber, start over lmao.
-
-<img width="538" alt="image" src="https://user-images.githubusercontent.com/8300099/229699632-ba0c5613-0c28-4423-9e97-4201a541876c.png">
-<img width="723" alt="image" src="https://user-images.githubusercontent.com/8300099/229700054-3b4f0a7c-f4be-4b1c-a4ef-4a2dfc6d3b6a.png">
-
-7. Your Beat Saber is succesfully patched!
+6. Your Beat Saber is succesfully patched!
 
 ## How to get mods
 
