@@ -19,3 +19,10 @@ You'll want to give this id to your support member so they can take a look at it
 - The current status of your selected app (version, if it's patched or not)
 - How many backups your have, their names, the file names in the backup, the size of the backup
 - Your installed mods and their status
+
+## Information which does not get uploaded
+- Your oculus/meta username
+- Your email address
+- Your password
+- Your login information
+- and everything else which isn't listed above
