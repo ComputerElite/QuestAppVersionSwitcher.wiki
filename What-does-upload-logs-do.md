@@ -6,10 +6,10 @@ In the `tools & options` tab of QuestAppVersionSwitcher you input your password 
 This will collect the information described below and upload it to OculusDB.
 OculusDB will give it a unique 6 character id.
 With this id anyone can access the log at https://oculusdb.rui2015.me/qavslogs
-You'll want to give this id to your support member so they can take a look at it and determin the issue.
+You'll want to give this id to your support member so they can take a look at it and determine the issue.
 
 ## Information which gets uploaded
-- your QuestAppVersionSwitcher version
+- Your QuestAppVersionSwitcher version
 - Your Android version
 - The amount of space available on your quest
 - The time you uploaded your log
