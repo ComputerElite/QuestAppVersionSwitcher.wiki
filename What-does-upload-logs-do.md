@@ -10,7 +10,7 @@ You'll want to give this id to your support member so they can take a look at it
 
 ## Information which gets uploaded
 - your QuestAppVersionSwitcher version
-- Your Anroid version
+- Your Android version
 - The amount of space available on your quest
 - The time you uploaded your log
 - If you are logged in or not
@@ -18,3 +18,4 @@ You'll want to give this id to your support member so they can take a look at it
 - The log of QuestAppVersionSwitcher (A list of things QuestAppVersionSwitcher did while it was running)
 - The current status of your selected app (version, if it's patched or not)
 - How many backups your have, their names, the file names in the backup, the size of the backup
+- Your installed mods and their status
